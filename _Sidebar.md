@@ -6,15 +6,9 @@
 </details>
 <details>
 <summary>クルーメイト</summary>
-
+* スクリーマー
 </details>
 <details>
 <summary>第三陣営</summary>
-
-</details>
-<summary>コンビネーション</summary>
-
-</details>
-<summary>属性</summary>
 
 </details>

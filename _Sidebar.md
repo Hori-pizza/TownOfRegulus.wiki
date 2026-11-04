@@ -8,7 +8,7 @@
 <summary>クルーメイト</summary>
 
 - [スクリーマー](https://github.com/Hori-pizza/TownOfRegulus/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC)
-- [ブリーズ](https://github.com/Hori-pizza/TownOfRegulus/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC)
+- [ブリーズ](https://github.com/Hori-pizza/TownOfRegulus/wiki/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA)
 
 </details>
 <details>

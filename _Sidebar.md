@@ -6,7 +6,9 @@
 </details>
 <details>
 <summary>クルーメイト</summary>
-・[すくりーまー](url)
+
+- [スクリーマー](https://github.com/Hori-pizza/TownOfRegulus/wiki/Screamer)
+
 </details>
 <details>
 <summary>第三陣営</summary>

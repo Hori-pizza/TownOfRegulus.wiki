@@ -6,7 +6,7 @@
 </details>
 <details>
 <summary>クルーメイト</summary>
-- スクリーマー
+・スクリーマー
 </details>
 <details>
 <summary>第三陣営</summary>

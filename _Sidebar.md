@@ -1,10 +1,20 @@
 [Home](https://github.com/Hori-pizza/TownOfRegulus/wiki)
 ***
 <details>
-<summary>▶ 役職一覧</summary>
+<summary>インポスター</summary>
 
-- Crewmate
-- Impostor
-- Neutral
+</details>
+<details>
+<summary>クルーメイト</summary>
+
+</details>
+<details>
+<summary>第三陣営</summary>
+
+</details>
+<summary>コンビネーション</summary>
+
+</details>
+<summary>属性</summary>
 
 </details>

@@ -17,4 +17,6 @@
 <details>
 <summary>コンビネーション</summary>
 
+- [オズの魔法使い](https://github.com/Hori-pizza/TownOfRegulus/wiki/%E3%82%AA%E3%82%BA%E3%81%AE%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84)
+
 </details>
